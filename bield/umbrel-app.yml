@@ -26,7 +26,7 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 submitter: David Sheffield
-submission: https://github.com/drumbum85/umbrel-community-apps
+submission: https://github.com/drumbum85/sheffield-umbrel-store
 releaseNotes: >-
   Bield 0.11.0, packaged for umbrelOS from the official Docker image
   (ghcr.io/manasseh-fikadu/bield), pinned by digest.

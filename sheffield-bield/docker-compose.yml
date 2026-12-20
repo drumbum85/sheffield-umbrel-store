@@ -3,7 +3,7 @@ version: "3.7"
 services:
   app_proxy:
     environment:
-      APP_HOST: bield_bield_1
+      APP_HOST: sheffield-bield_bield_1
       APP_PORT: 4700
 
   bield:

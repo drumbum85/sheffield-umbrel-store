@@ -1,8 +1,8 @@
 manifestVersion: 1
-id: bield
+id: sheffield-bield
 category: Networking
 name: Bield
-icon: https://raw.githubusercontent.com/drumbum85/sheffield-umbrel-store/master/bield/images/icon.svg
+icon: https://raw.githubusercontent.com/drumbum85/sheffield-umbrel-store/master/sheffield-bield/images/icon.svg
 version: "0.11.0"
 tagline: A control plane for every machine on your tailnet
 description: >-

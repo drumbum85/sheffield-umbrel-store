@@ -1,7 +1,8 @@
 manifestVersion: 1
 id: bield
-category: networking
+category: Networking
 name: Bield
+icon: https://raw.githubusercontent.com/drumbum85/sheffield-umbrel-store/master/bield/images/icon.svg
 version: "0.11.0"
 tagline: A control plane for every machine on your tailnet
 description: >-
@@ -22,6 +23,9 @@ dependencies: []
 repo: https://github.com/manasseh-fikadu/bield
 support: https://github.com/manasseh-fikadu/bield/issues
 port: 4700
+gallery:
+  - https://raw.githubusercontent.com/manasseh-fikadu/bield/main/docs/images/device.png
+  - https://raw.githubusercontent.com/manasseh-fikadu/bield/main/docs/images/docker.png
 path: ""
 defaultUsername: ""
 defaultPassword: ""

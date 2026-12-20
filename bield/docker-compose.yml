@@ -1,0 +1,27 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: bield_bield_1
+      APP_PORT: 4700
+
+  bield:
+    image: ghcr.io/manasseh-fikadu/bield:0.11.0@sha256:1be34fe4eaeb2915116b5b6cee601946ab430e9e20458a0e57f228d12cd1b36a
+    restart: on-failure
+    stop_grace_period: 1m
+    environment:
+      BIELD_HOSTNAME: "bield"
+      # The setup page normally listens on the container's loopback only.
+      # Binding it to the container network lets Umbrel's app proxy reach it
+      # for the first-run Tailscale login. It only ever shows login state,
+      # never the app or its API.
+      BIELD_SETUP_LISTEN: "0.0.0.0:4700"
+    volumes:
+      # Named volume, seeded by Docker from the image's /data (owned by the
+      # image's user 65532). Holds Bield's database, its Tailscale node
+      # identity, and its SSH key.
+      - data:/data
+
+volumes:
+  data:

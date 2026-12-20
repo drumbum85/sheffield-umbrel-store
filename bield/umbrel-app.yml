@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: bield
+category: networking
+name: Bield
+version: "0.11.0"
+tagline: A control plane for every machine on your tailnet
+description: >-
+  Bield is a self-hosted control plane for the machines on your Tailscale
+  tailnet. It shows every machine in one place: health and metrics history,
+  website/port/DNS checks and alerts, Docker containers, plus a browser
+  terminal and file manager over SSH.
+
+
+  Bield joins your tailnet as its own machine named "bield". On first start,
+  read the app logs for the Tailscale login link and sign it in; whoever logs
+  it in becomes its first admin. After that, use Bield at
+  https://bield.<your-tailnet>.ts.net — this app page only shows Bield's
+  setup and login state.
+developer: Manasseh Fikadu
+website: https://manasseh-fikadu.github.io/bield/
+dependencies: []
+repo: https://github.com/manasseh-fikadu/bield
+support: https://github.com/manasseh-fikadu/bield/issues
+port: 4700
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: David Sheffield
+submission: https://github.com/drumbum85/umbrel-community-apps
+releaseNotes: >-
+  Bield 0.11.0, packaged for umbrelOS from the official Docker image
+  (ghcr.io/manasseh-fikadu/bield), pinned by digest.
